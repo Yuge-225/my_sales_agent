@@ -1,0 +1,14 @@
+# Environment variables
+.env
+*.env
+
+# Agent config (contains account-specific IDs)
+agent_config.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
